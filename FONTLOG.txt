@@ -1,0 +1,17 @@
+FONTLOG for Thimir Cut
+======================
+
+Thimir Cut is a slanted, chisel-cut display typeface for Tamil and Latin in
+Light, Regular and Bold.
+
+Changelog
+---------
+2026-12-18 (Fawzar) Thimir Cut v5.000
+- First public release under the name Thimir Cut (previously Fawzar Thimir Cut).
+- Added the Google Fonts Latin Core accented letters and combining accents.
+- Attached the dotted circle to the Tamil vowel signs.
+
+Acknowledgements
+----------------
+Fawzar - design (https://github.com/fawzar)
+Noto Sans Tamil, Noto Sans, Noto Sans Math and Noto Sans Symbols 2 by Google - base designs, used under the OFL.

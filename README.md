@@ -1,0 +1,45 @@
+# Thimir Cut
+
+**திமிர்** (Thimir, "swagger, attitude") is a slanted display typeface for Tamil and Latin with a confident, chisel-cut edge. Strokes end in sharp angled cuts and lean forward together, so headlines feel quick and bold. It comes in three weights, **Light**, **Regular** and **Bold**, and is made for posters, titles, film and event graphics, packaging and social media.
+
+![Thimir Cut specimen](documentation/specimen.png)
+
+## Character set
+
+- the full Tamil Unicode block (72 characters), with complete Tamil OpenType shaping: conjuncts, vowel signs, க்ஷ, ஸ்ரீ and Tamil numerals
+- the Google Fonts Latin Core set: English and most Western, Central and Eastern European languages (Polish, Czech, Romanian, Turkish, Latvian and more), with combining accents
+- digits, punctuation, ₹, € and the dotted circle
+
+## Download
+
+| Weight | Desktop | Web |
+| --- | --- | --- |
+| Light | [ThimirCut-Light.ttf](fonts/ttf/ThimirCut-Light.ttf) | [ThimirCut-Light.woff2](fonts/webfonts/ThimirCut-Light.woff2) |
+| Regular | [ThimirCut-Regular.ttf](fonts/ttf/ThimirCut-Regular.ttf) | [ThimirCut-Regular.woff2](fonts/webfonts/ThimirCut-Regular.woff2) |
+| Bold | [ThimirCut-Bold.ttf](fonts/ttf/ThimirCut-Bold.ttf) | [ThimirCut-Bold.woff2](fonts/webfonts/ThimirCut-Bold.woff2) |
+
+```css
+@font-face {
+  font-family: "Thimir Cut";
+  src: url("ThimirCut-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+```
+
+## Building
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/build.py          # sources/ -> fonts/
+python scripts/test_font.py      # coverage and shaping checks
+python scripts/render_specimen.py
+```
+
+`sources/` holds the drawn letterforms for each weight. `build.py` adds the accented Latin letters, drawing each accent from the font's own accent shapes (´ ` ¨ ¯ ¸ and the dot of i) or cutting new ones to the same stroke thickness, adds mark positioning for combining accents, attaches the dotted circle to the Tamil vowel signs, and sets the names, metrics and rendering tables. `test_font.py` checks that every Tamil character and the whole Latin Core set are present and that 319 Tamil strings shape exactly as in the sources.
+
+## Credits and license
+
+Designed by Fawzar. The letterforms are adapted from **Noto Sans Tamil**, **Noto Sans**, **Noto Sans Math** and **Noto Sans Symbols 2**, © 2015–2018 Google Inc. and Google LLC, used under the SIL Open Font License.
+
+Thimir Cut is licensed under the [SIL Open Font License 1.1](OFL.txt). You can use it free in personal and commercial work, and bundle, modify and share it. You can't sell the font on its own.

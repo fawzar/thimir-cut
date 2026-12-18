@@ -1,0 +1,3 @@
+# This is the official list of project authors for copyright purposes.
+Fawzar (https://github.com/fawzar)
+Google Inc. / Google LLC (Noto Sans Tamil, Noto Sans, Noto Sans Math and Noto Sans Symbols 2, the base designs)
