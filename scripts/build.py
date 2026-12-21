@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
 """Build Thimir Cut Light, Regular and Bold from sources/.
 
+Each weight has two source files:
+
+    sources/ThimirCut-<Weight>.ufo          outlines and advance widths (edit in
+                                            FontForge, Fontra, Glyphs, RoboFont...)
+    sources/ThimirCut-<Weight>.layout.ttx   character map and OpenType layout
+
+Redraw, move or resize any glyph and change its width, but keep glyph names and
+Unicode values as they are: the Tamil shaping rules refer to glyphs by name.
+
 For each weight this script
 - adds the accented letters of the Google Fonts Latin Core set, drawing each
   accent from the font's own marks (taken from letters such as á, š, å, ç and i)
@@ -24,6 +33,10 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.pens.basePen import BasePen
 from fontTools.otlLib import builder as otl
+from fontTools.ufoLib import UFOReader
+from fontTools.pens.ttGlyphPen import TTGlyphPointPen
+from fontTools.misc.roundTools import otRound
+from types import SimpleNamespace
 import copy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +49,42 @@ WEIGHTS = {"Light": 300, "Regular": 400, "Bold": 700}
 ASCENT, DESCENT = 1140, -480
 BUILD_DATE = 3_880_915_200  # 2026-12-18, fixed for reproducible builds
 CW = dict(clockwise=True)
+
+
+# ------------------------------------------------------------------ sources
+def load(style):
+    """Join the UFO outlines and the layout tables into one font."""
+    font = TTFont(recalcTimestamp=False)
+    font.importXML(ROOT / f"sources/ThimirCut-{style}.layout.ttx")
+    order = font.getGlyphOrder()
+    cmap = {}
+    for cp, name in font.getBestCmap().items():
+        cmap.setdefault(name, []).append(cp)
+    glyf = newTable("glyf"); glyf.glyphOrder = order; glyf.glyphs = {}
+    hmtx = newTable("hmtx"); hmtx.metrics = {}
+    with UFOReader(ROOT / f"sources/ThimirCut-{style}.ufo") as reader:
+        layer = reader.getGlyphSet()
+        missing = set(order) - set(layer.keys())
+        assert not missing, f"glyphs missing from the UFO: {sorted(missing)[:10]}"
+        names = dict.fromkeys(order)
+        for name in order:
+            info = SimpleNamespace(unicodes=[], width=0)
+            pen = TTGlyphPointPen(glyphSet=names)
+            layer.readGlyph(name, info, pen)
+            assert sorted(info.unicodes or []) == sorted(cmap.get(name, [])), \
+                f"{name}: Unicode values changed in the UFO; keep them as they are"
+            glyf.glyphs[name] = pen.glyph()
+            hmtx.metrics[name] = (otRound(info.width or 0), 0)
+    font["glyf"], font["hmtx"], font["loca"] = glyf, hmtx, newTable("loca")
+    for name in order:
+        g = glyf[name]
+        g.recalcBounds(glyf)
+        # A glyph made of one component with the same width takes its metrics from it.
+        if g.isComposite() and len(g.components) == 1 and \
+                hmtx.metrics[g.components[0].glyphName][0] == hmtx.metrics[name][0]:
+            g.components[0].flags |= 0x200  # USE_MY_METRICS
+        hmtx.metrics[name] = (hmtx.metrics[name][0], getattr(g, "xMin", 0) if g.numberOfContours else 0)
+    return font
 
 
 # ------------------------------------------------------------------ paths
@@ -588,7 +637,7 @@ def finish(font, style, weight):
 
 def main():
     for style, weight in WEIGHTS.items():
-        font = TTFont(ROOT / f"sources/ThimirCut-{style}-source.ttf", recalcTimestamp=False)
+        font = load(style)
         n = add_latin(font)
         attach_dotted_circle(font)
         ps = finish(font, style, weight)

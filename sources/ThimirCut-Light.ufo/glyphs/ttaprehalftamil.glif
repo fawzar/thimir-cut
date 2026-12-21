@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ttaprehalftamil" format="2">
+  <advance width="666"/>
+  <outline>
+    <contour>
+      <point x="355" y="881" type="qcurve"/>
+      <point x="357" y="923" type="line"/>
+      <point x="420" y="907" type="line"/>
+      <point x="445" y="900"/>
+      <point x="483" y="890"/>
+      <point x="483" y="890" type="qcurve"/>
+      <point x="483" y="890"/>
+      <point x="472" y="864"/>
+      <point x="464" y="846" type="qcurve"/>
+      <point x="444" y="802" type="line"/>
+      <point x="398" y="808" type="line"/>
+      <point x="352" y="813" type="line"/>
+      <point x="352" y="826" type="line"/>
+      <point x="352" y="831"/>
+      <point x="354" y="863"/>
+    </contour>
+    <contour>
+      <point x="110" y="611" type="qcurve"/>
+      <point x="112" y="620"/>
+      <point x="116" y="620" type="qcurve"/>
+      <point x="117" y="620"/>
+      <point x="138" y="612"/>
+      <point x="151" y="607" type="qcurve"/>
+      <point x="174" y="597"/>
+      <point x="182" y="589"/>
+      <point x="181" y="580" type="qcurve"/>
+      <point x="181" y="576"/>
+      <point x="173" y="507"/>
+      <point x="160" y="398"/>
+      <point x="152" y="334" type="qcurve"/>
+      <point x="144" y="270"/>
+      <point x="132" y="161"/>
+      <point x="125" y="92"/>
+      <point x="125" y="88" type="qcurve"/>
+      <point x="126" y="74" type="line"/>
+      <point x="393" y="74" type="line"/>
+      <point x="492" y="74"/>
+      <point x="602" y="74"/>
+      <point x="649" y="72"/>
+      <point x="658" y="69"/>
+      <point x="657" y="66" type="qcurve"/>
+      <point x="655" y="58"/>
+      <point x="644" y="35" type="qcurve"/>
+      <point x="632" y="13" type="line"/>
+      <point x="477" y="10" type="line"/>
+      <point x="435" y="9"/>
+      <point x="324" y="8"/>
+      <point x="216" y="7"/>
+      <point x="176" y="6" type="qcurve"/>
+      <point x="30" y="6" type="line"/>
+      <point x="29" y="21" type="line"/>
+      <point x="29" y="24"/>
+      <point x="39" y="106"/>
+      <point x="56" y="234"/>
+      <point x="76" y="379"/>
+      <point x="95" y="511"/>
+      <point x="108" y="602"/>
+    </contour>
+  </outline>
+</glyph>

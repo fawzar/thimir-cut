@@ -36,7 +36,14 @@ python scripts/test_font.py      # coverage and shaping checks
 python scripts/render_specimen.py
 ```
 
-`sources/` holds the drawn letterforms for each weight. `build.py` adds the accented Latin letters, drawing each accent from the font's own accent shapes (´ ` ¨ ¯ ¸ and the dot of i) or cutting new ones to the same stroke thickness, adds mark positioning for combining accents, attaches the dotted circle to the Tamil vowel signs, and sets the names, metrics and rendering tables. `test_font.py` checks that every Tamil character and the whole Latin Core set are present and that 319 Tamil strings shape exactly as in the sources.
+Each weight has editable sources in `sources/`:
+
+- `ThimirCut-<Weight>.ufo`: the letter drawings and widths. Open it in a font editor such as [FontForge](https://fontforge.org), [Fontra](https://fontra.xyz), Glyphs or RoboFont, redraw any letter, then run `python scripts/build.py`.
+- `ThimirCut-<Weight>.layout.ttx`: the character map and the Tamil OpenType shaping rules.
+
+Keep glyph names and Unicode values as they are, because the Tamil shaping rules refer to glyphs by name.
+
+`build.py` joins the two, adds the accented Latin letters (each accent is taken from the font's own accent shapes, ´ ` ¨ ¯ ¸ and the dot of i, or cut to the same stroke thickness), adds mark positioning for combining accents, attaches the dotted circle to the Tamil vowel signs, and sets the names, metrics and rendering tables. `test_font.py` checks that every Tamil character and the whole Latin Core set are present and that 319 Tamil strings shape exactly as the sources define.
 
 ## Credits and license
 

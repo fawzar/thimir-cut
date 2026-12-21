@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblleft.tamil" format="2">
+  <advance width="418"/>
+  <unicode hex="201C"/>
+  <outline>
+    <contour>
+      <point x="145" y="625" type="qcurve"/>
+      <point x="153" y="634"/>
+      <point x="164" y="638"/>
+      <point x="188" y="638" type="qcurve"/>
+      <point x="210" y="638"/>
+      <point x="222" y="635"/>
+      <point x="229" y="627" type="qcurve"/>
+      <point x="238" y="617"/>
+      <point x="235" y="595"/>
+      <point x="222" y="555" type="qcurve"/>
+      <point x="210" y="516"/>
+      <point x="189" y="437"/>
+      <point x="191" y="435" type="qcurve"/>
+      <point x="192" y="434"/>
+      <point x="200" y="445"/>
+      <point x="226" y="488"/>
+      <point x="255" y="539" type="qcurve"/>
+      <point x="270" y="566"/>
+      <point x="300" y="611"/>
+      <point x="307" y="619" type="qcurve"/>
+      <point x="321" y="635" type="line"/>
+      <point x="353" y="633" type="line"/>
+      <point x="374" y="632"/>
+      <point x="389" y="628"/>
+      <point x="394" y="622" type="qcurve"/>
+      <point x="400" y="616"/>
+      <point x="401" y="602"/>
+      <point x="388" y="554"/>
+      <point x="369" y="495" type="qcurve"/>
+      <point x="353" y="445"/>
+      <point x="336" y="396"/>
+      <point x="330" y="390" type="qcurve"/>
+      <point x="323" y="383"/>
+      <point x="305" y="379"/>
+      <point x="272" y="378" type="qcurve"/>
+      <point x="231" y="376"/>
+      <point x="198" y="386"/>
+      <point x="190" y="401" type="qcurve"/>
+      <point x="186" y="411" type="line"/>
+      <point x="172" y="393" type="line"/>
+      <point x="160" y="378"/>
+      <point x="132" y="370"/>
+      <point x="90" y="369" type="qcurve"/>
+      <point x="64" y="368"/>
+      <point x="49" y="371"/>
+      <point x="41" y="377" type="qcurve"/>
+      <point x="27" y="390"/>
+      <point x="33" y="431"/>
+      <point x="57" y="477" type="qcurve"/>
+      <point x="81" y="522"/>
+      <point x="133" y="609"/>
+    </contour>
+  </outline>
+</glyph>

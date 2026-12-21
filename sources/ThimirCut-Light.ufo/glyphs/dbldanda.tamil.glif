@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dbldanda.tamil" format="2">
+  <advance width="570"/>
+  <unicode hex="0965"/>
+  <outline>
+    <contour>
+      <point x="396" y="-49" type="line"/>
+      <point x="396" y="603" type="line"/>
+      <point x="482" y="603" type="line"/>
+      <point x="482" y="-49" type="line"/>
+    </contour>
+    <contour>
+      <point x="176" y="-49" type="line"/>
+      <point x="176" y="603" type="line"/>
+      <point x="262" y="603" type="line"/>
+      <point x="262" y="-49" type="line"/>
+    </contour>
+  </outline>
+</glyph>

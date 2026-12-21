@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon.tamil" format="2">
+  <advance width="250"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="158" y="452" type="qcurve"/>
+      <point x="166" y="458"/>
+      <point x="187" y="458" type="qcurve"/>
+      <point x="224" y="458"/>
+      <point x="231" y="426" type="qcurve"/>
+      <point x="233" y="412"/>
+      <point x="217" y="378"/>
+      <point x="205" y="370" type="qcurve"/>
+      <point x="191" y="362"/>
+      <point x="156" y="364"/>
+      <point x="145" y="373" type="qcurve"/>
+      <point x="138" y="379"/>
+      <point x="134" y="390"/>
+      <point x="134" y="404" type="qcurve"/>
+      <point x="134" y="435"/>
+    </contour>
+    <contour>
+      <point x="95" y="95" type="qcurve"/>
+      <point x="100" y="100"/>
+      <point x="134" y="99" type="qcurve"/>
+      <point x="166" y="98" type="line"/>
+      <point x="166" y="84" type="line"/>
+      <point x="165" y="75"/>
+      <point x="145" y="33"/>
+      <point x="123" y="-7" type="qcurve"/>
+      <point x="99" y="-48"/>
+      <point x="75" y="-85"/>
+      <point x="56" y="-93"/>
+      <point x="43" y="-90" type="qcurve"/>
+      <point x="30" y="-88"/>
+      <point x="30" y="-80" type="qcurve"/>
+      <point x="30" y="-75"/>
+      <point x="49" y="-23"/>
+      <point x="72" y="41"/>
+      <point x="93" y="92"/>
+    </contour>
+  </outline>
+</glyph>

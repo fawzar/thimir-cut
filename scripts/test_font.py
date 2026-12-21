@@ -2,7 +2,7 @@
 """Check the built fonts.
 
 - every assigned Tamil code point and the Google Fonts Latin Core set are present;
-- Tamil shapes exactly as in the source fonts, with no .notdef or dotted circle;
+- Tamil shapes exactly as in the UFO + layout sources, with no .notdef or dotted circle;
 - combining accents attach to Latin letters and to the dotted circle.
 
     python scripts/test_font.py
@@ -11,10 +11,13 @@ from pathlib import Path
 import sys, unicodedata
 
 import glyphsets
+import tempfile
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from build import load  # noqa: E402
 WEIGHTS = ("Light", "Regular", "Bold")
 VOWELS = "அஆஇஈஉஊஎஏஐஒஓஔஃ"
 CONSONANTS = "கஙசஞடணதநபமயரலவழளறனஜஷஸஹஶ"
@@ -41,7 +44,8 @@ def main():
     tamil = [c for c in range(0xB80, 0xC00) if unicodedata.category(chr(c)) != "Cn"]
     for w in WEIGHTS:
         out = ROOT / f"fonts/ttf/ThimirCut-{w}.ttf"
-        src = ROOT / f"sources/ThimirCut-{w}-source.ttf"
+        src = Path(tempfile.mkdtemp()) / f"{w}-source.ttf"
+        load(w).save(src)
         cmap = TTFont(out).getBestCmap()
         missing = [hex(c) for c in tamil + list(core) if c not in cmap]
         assert not missing, (w, "missing", missing)

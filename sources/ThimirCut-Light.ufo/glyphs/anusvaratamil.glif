@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anusvaratamil" format="2">
+  <advance width="352"/>
+  <unicode hex="0B82"/>
+  <outline>
+    <contour>
+      <point x="56" y="722" type="qcurve"/>
+      <point x="56" y="775"/>
+      <point x="123" y="843"/>
+      <point x="176" y="843" type="qcurve"/>
+      <point x="229" y="843"/>
+      <point x="296" y="775"/>
+      <point x="296" y="722" type="qcurve"/>
+      <point x="296" y="669"/>
+      <point x="229" y="602"/>
+      <point x="176" y="602" type="qcurve"/>
+      <point x="123" y="602"/>
+      <point x="56" y="669"/>
+    </contour>
+    <contour>
+      <point x="116" y="722" type="qcurve"/>
+      <point x="116" y="695"/>
+      <point x="149" y="660"/>
+      <point x="176" y="660" type="qcurve"/>
+      <point x="202" y="660"/>
+      <point x="236" y="695"/>
+      <point x="236" y="722" type="qcurve"/>
+      <point x="236" y="750"/>
+      <point x="202" y="785"/>
+      <point x="176" y="785" type="qcurve"/>
+      <point x="149" y="785"/>
+      <point x="116" y="750"/>
+    </contour>
+  </outline>
+</glyph>

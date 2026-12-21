@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period.tamil" format="2">
+  <advance width="147"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="54" y="96" type="qcurve"/>
+      <point x="69" y="105"/>
+      <point x="106" y="103"/>
+      <point x="117" y="92" type="qcurve"/>
+      <point x="125" y="85"/>
+      <point x="130" y="74"/>
+      <point x="130" y="60" type="qcurve"/>
+      <point x="130" y="45"/>
+      <point x="125" y="34"/>
+      <point x="116" y="25" type="qcurve"/>
+      <point x="99" y="10"/>
+      <point x="54" y="6"/>
+      <point x="39" y="19" type="qcurve"/>
+      <point x="30" y="27"/>
+      <point x="30" y="45" type="qcurve"/>
+      <point x="30" y="84"/>
+    </contour>
+  </outline>
+</glyph>

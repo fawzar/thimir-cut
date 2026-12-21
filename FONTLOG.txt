@@ -11,6 +11,9 @@ Changelog
 - Added the Google Fonts Latin Core accented letters and combining accents.
 - Attached the dotted circle to the Tamil vowel signs.
 
+2026-12-21 (Fawzar)
+- Sources are now editable UFOs (one per weight) with a layout TTX file, replacing TTF sources.
+
 Acknowledgements
 ----------------
 Fawzar - design (https://github.com/fawzar)

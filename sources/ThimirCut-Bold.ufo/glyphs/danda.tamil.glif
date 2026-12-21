@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="danda.tamil" format="2">
+  <advance width="350"/>
+  <unicode hex="0964"/>
+  <outline>
+    <contour>
+      <point x="176" y="-49" type="line"/>
+      <point x="176" y="603" type="line"/>
+      <point x="262" y="603" type="line"/>
+      <point x="262" y="-49" type="line"/>
+    </contour>
+  </outline>
+</glyph>

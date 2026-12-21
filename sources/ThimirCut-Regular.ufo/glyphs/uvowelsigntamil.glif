@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uvowelsigntamil" format="2">
+  <advance width="812"/>
+  <unicode hex="0BC1"/>
+  <outline>
+    <contour>
+      <point x="585" y="0" type="qcurve"/>
+      <point x="518" y="0"/>
+      <point x="435" y="77"/>
+      <point x="391" y="219"/>
+      <point x="373" y="395"/>
+      <point x="373" y="479" type="qcurve"/>
+      <point x="373" y="528"/>
+      <point x="375" y="613"/>
+      <point x="376" y="686" type="qcurve"/>
+      <point x="39" y="686" type="line"/>
+      <point x="39" y="800" type="line"/>
+      <point x="516" y="800" type="line"/>
+      <point x="591" y="800"/>
+      <point x="680" y="755"/>
+      <point x="711" y="704" type="qcurve"/>
+      <point x="738" y="651"/>
+      <point x="773" y="496"/>
+      <point x="773" y="381" type="qcurve"/>
+      <point x="773" y="197"/>
+      <point x="670" y="0"/>
+    </contour>
+    <contour>
+      <point x="485" y="487" type="qcurve"/>
+      <point x="485" y="332"/>
+      <point x="532" y="117"/>
+      <point x="581" y="117" type="qcurve"/>
+      <point x="617" y="117"/>
+      <point x="660" y="279"/>
+      <point x="660" y="383" type="qcurve"/>
+      <point x="660" y="452"/>
+      <point x="642" y="556"/>
+      <point x="626" y="592" type="qcurve"/>
+      <point x="611" y="639"/>
+      <point x="560" y="686"/>
+      <point x="497" y="686" type="qcurve"/>
+      <point x="490" y="686" type="line"/>
+      <point x="488" y="618"/>
+      <point x="485" y="537"/>
+    </contour>
+  </outline>
+</glyph>

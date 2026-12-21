@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft.tamil" format="2">
+  <advance width="255"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="160" y="634" type="qcurve"/>
+      <point x="171" y="638"/>
+      <point x="215" y="633"/>
+      <point x="225" y="626" type="qcurve"/>
+      <point x="235" y="619"/>
+      <point x="237" y="608" type="qcurve"/>
+      <point x="238" y="604"/>
+      <point x="226" y="559"/>
+      <point x="216" y="531" type="qcurve"/>
+      <point x="207" y="504"/>
+      <point x="190" y="447"/>
+      <point x="186" y="433" type="qcurve"/>
+      <point x="179" y="407"/>
+      <point x="166" y="383"/>
+      <point x="138" y="376"/>
+      <point x="105" y="373" type="qcurve"/>
+      <point x="75" y="370"/>
+      <point x="55" y="372"/>
+      <point x="46" y="376" type="qcurve"/>
+      <point x="27" y="388"/>
+      <point x="35" y="431"/>
+      <point x="67" y="491" type="qcurve"/>
+      <point x="99" y="554"/>
+      <point x="149" y="630"/>
+    </contour>
+  </outline>
+</glyph>

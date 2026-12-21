@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="viramatamil" format="2">
+  <unicode hex="0BCD"/>
+  <outline>
+    <contour>
+      <point x="-278" y="678" type="qcurve"/>
+      <point x="-307" y="678"/>
+      <point x="-345" y="715"/>
+      <point x="-345" y="745" type="qcurve"/>
+      <point x="-345" y="774"/>
+      <point x="-307" y="812"/>
+      <point x="-278" y="812" type="qcurve"/>
+      <point x="-249" y="812"/>
+      <point x="-211" y="774"/>
+      <point x="-211" y="745" type="qcurve"/>
+      <point x="-211" y="715"/>
+      <point x="-249" y="678"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis.tamil" format="2">
+  <advance width="620"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="528" y="102" type="qcurve"/>
+      <point x="548" y="110"/>
+      <point x="592" y="96"/>
+      <point x="598" y="79" type="qcurve"/>
+      <point x="603" y="69"/>
+      <point x="591" y="33"/>
+      <point x="581" y="23" type="qcurve"/>
+      <point x="571" y="14"/>
+      <point x="546" y="12" type="qcurve"/>
+      <point x="530" y="11"/>
+      <point x="519" y="14"/>
+      <point x="510" y="22" type="qcurve"/>
+      <point x="497" y="34"/>
+      <point x="497" y="53" type="qcurve"/>
+      <point x="497" y="89"/>
+    </contour>
+    <contour>
+      <point x="60" y="97" type="qcurve"/>
+      <point x="87" y="109"/>
+      <point x="111" y="96" type="qcurve"/>
+      <point x="138" y="82"/>
+      <point x="129" y="45" type="qcurve"/>
+      <point x="123" y="20"/>
+      <point x="98" y="10" type="qcurve"/>
+      <point x="68" y="-5"/>
+      <point x="43" y="13" type="qcurve"/>
+      <point x="35" y="20"/>
+      <point x="30" y="31"/>
+      <point x="30" y="43" type="qcurve"/>
+      <point x="30" y="84"/>
+    </contour>
+    <contour>
+      <point x="287" y="96" type="qcurve"/>
+      <point x="299" y="104"/>
+      <point x="316" y="104" type="qcurve"/>
+      <point x="342" y="104"/>
+      <point x="368" y="78"/>
+      <point x="364" y="55" type="qcurve"/>
+      <point x="356" y="8"/>
+      <point x="307" y="8" type="qcurve"/>
+      <point x="264" y="8"/>
+      <point x="264" y="48" type="qcurve"/>
+      <point x="264" y="79"/>
+    </contour>
+  </outline>
+</glyph>
